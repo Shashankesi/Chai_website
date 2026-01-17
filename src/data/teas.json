@@ -1,0 +1,85 @@
+{
+  "allTeas": [
+    {
+      "id": 1,
+      "name": "Masala Chai",
+      "category": "masala",
+      "description": "Traditional blend of black tea, milk, and aromatic spices",
+      "price": 120,
+      "rating": 4.8,
+      "image": "/images/masala.png",
+      "details": "A warming blend of cardamom, cinnamon, cloves, and ginger with premium black tea"
+    },
+    {
+      "id": 2,
+      "name": "Kesar Tea",
+      "category": "milk",
+      "description": "Creamy milk tea infused with saffron and almonds",
+      "price": 150,
+      "rating": 4.9,
+      "image": "/images/kesar.png",
+      "details": "Rich and luxurious with golden saffron threads and roasted almonds"
+    },
+    {
+      "id": 3,
+      "name": "Rose Tea",
+      "category": "milk",
+      "description": "Delicate blend with aromatic rose petals and milk",
+      "price": 140,
+      "rating": 4.7,
+      "image": "/images/rose.png",
+      "details": "Fragrant rose petals blended with black tea and steamed milk"
+    },
+    {
+      "id": 4,
+      "name": "Tulsi Tea",
+      "category": "herbal",
+      "description": "Holy basil tea for wellness and rejuvenation",
+      "price": 100,
+      "rating": 4.6,
+      "image": "/images/tulsi.png",
+      "details": "Pure organic Tulsi leaves with a hint of honey"
+    },
+    {
+      "id": 5,
+      "name": "Cardamom Tea",
+      "category": "masala",
+      "description": "Premium cardamom-infused black tea with milk",
+      "price": 130,
+      "rating": 4.8,
+      "image": "/images/card.png",
+      "details": "Whole cardamom pods crushed fresh for maximum aroma"
+    },
+    {
+      "id": 6,
+      "name": "Green Tea",
+      "category": "green",
+      "description": "Antioxidant-rich green tea with jasmine flowers",
+      "price": 110,
+      "rating": 4.5,
+      "image": "/images/green.png",
+      "details": "Premium grade green tea with delicate jasmine aroma"
+    },
+    {
+      "id": 7,
+      "name": "Ginger Tea",
+      "category": "herbal",
+      "description": "Warming ginger tea with honey and lemon",
+      "price": 105,
+      "rating": 4.7,
+      "image": "/images/ginger.png",
+      "details": "Fresh ginger root, honey, and lemon for immunity"
+    },
+    {
+      "id": 8,
+      "name": "Adrak Chai",
+      "category": "masala",
+      "description": "Spicy ginger and cardamom black tea",
+      "price": 125,
+      "rating": 4.8,
+      "image": "/images/adrak.png",
+      "details": "Bold and warming with fresh ginger and warming spices"
+    }
+  ],
+  "categories": ["milk", "masala", "green", "herbal"]
+}

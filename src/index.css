@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Noto+Serif+Devanagari:wght@400;700&family=Georgia:wght@400;700&display=swap');
+
+:root {
+  /* Chai Color Palette */
+  --color-primary: #8B6F47;
+  --color-primary-dark: #6D4C41;
+  --color-primary-light: #D4A574;
+  --color-secondary: #D4A574;
+  --color-accent: #C8956F;
+  --color-success: #81C784;
+
+  /* Warm Chai Colors */
+  --color-chai-dark: #4e342e;
+  --color-chai-warm: #8B6F47;
+  --color-chai-light: #D7CCC8;
+  --color-chai-gold: #F9E79F;
+  --color-chai-brown: #5D4037;
+
+  /* Neutrals */
+  --color-white: #FFFAF5;
+  --color-black: #1a1a1a;
+  --color-gray-light: #F5F5F5;
+  --color-gray-dark: #333333;
+
+  /* Typography */
+  --font-primary: 'Playfair Display', serif;
+  --font-secondary: 'Georgia', serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.6s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-white);
+  color: var(--color-black);
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gray-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-dark);
+}
